@@ -1,0 +1,16 @@
+- name : Installing package
+  hosts : frontend
+  connection : local
+  become : yes
+
+  tasks : 
+  - name : installing nginx
+    ansible.builtin.dnf :
+      name : nginx
+
+  - name : starting nginx 
+    service : 
+      state : started 
+      
+    
+      
