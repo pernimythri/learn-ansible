@@ -7,10 +7,11 @@
   - name : installing nginx
     ansible.builtin.dnf :
       name : nginx
+      state : present 
 
   - name : starting nginx 
     service : 
       state : started 
-      
+
     
       
