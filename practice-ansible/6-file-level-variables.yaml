@@ -1,0 +1,10 @@
+- name : printing vars
+  hosts : localhost
+  connection : local
+  vars_files:
+  - 6-file-level-declaring-vars.yaml
+  
+  tasks :
+  - name : prining file level vars
+    debug :
+      msg : " name is {{full_name}} ,studing {{class}} , age is {{age}}"

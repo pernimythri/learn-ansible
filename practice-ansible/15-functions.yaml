@@ -1,0 +1,21 @@
+- name : filters or functions
+  hosts : local
+  connection : local
+  vars :
+    fullname : 
+      - mythri
+      - perni
+    fruits : mango,water melon,sapota
+    clg : vignan
+
+
+  tasks :
+  - name : predefined functions
+    debug :
+      msg : 
+      - "my name is {{Name | default ('mythri')}}" # ansible-playbook 15-functions.yaml -e "Name=hari"
+      - "my name is {{fullname | join('')}}"
+      - "list is {{fruits | split(',')}}"
+      - "clg in upper case {{clg | upper()}}"
+
+    

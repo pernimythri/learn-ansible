@@ -1,0 +1,19 @@
+- name : installing package
+  hosts : frontend
+  connection : local
+  become : yes
+
+  tasks :
+  - name : installing nginx
+    dnf :  # package
+      name : nginx
+      state : present
+  
+  - name : Starting nginx
+    service :
+      name : nginx
+      state : started
+      enabled : yes # Automatically start Nginx during system boot
+        
+
+      

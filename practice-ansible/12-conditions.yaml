@@ -1,0 +1,19 @@
+- name : conditions
+  hosts : localhost
+  connection : local
+  vars_prompt :
+  - name : number
+    prompt : enter a number
+    private : false
+    
+
+  tasks :
+  - name : is even 
+    debug :
+      msg : "{{number}} is even"
+    when : (number | int)%2==0 # defaultly input in string format so keeping | int
+
+  - name : is odd
+    debug :
+      msg : "{{number}} is odd"
+    when : (number | int)%2!=0

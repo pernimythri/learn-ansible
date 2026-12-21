@@ -1,0 +1,19 @@
+- name : printing vars
+  hosts : localhost
+  connection : local
+
+  vars :
+    myname : mythri
+  
+  tasks :
+  - name : play level vars
+    debug :
+      msg : "{{myname}}"
+  - name : task level vars
+    vars :
+      myname : perni vinay
+    debug :
+      msg : "{{myname}}"
+      
+
+

@@ -1,0 +1,14 @@
+- name : installing packages through loop
+  hosts : local
+  connection : local
+  become : yes
+
+  tasks :
+  - name : installing packages
+    package :
+      name : "{{item}}"
+      state : present
+    loop :
+      - nginx
+      - git
+      - htop

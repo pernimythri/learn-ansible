@@ -1,0 +1,11 @@
+- name : command level vars
+  hosts : localhost
+  connection : local
+
+  tasks :
+  - name : giving value to vars in command level
+    debug :
+      msg : " my name is {{fullname}}" # ansible-playbook filename -e "fullname=mythri"
+
+# priority
+# cmd , task ,file, prompt , play, inventory

@@ -1,0 +1,11 @@
+- name : creating user using ansible
+  hosts : local
+  connection : local
+  become : yes
+
+  tasks :
+  - name : create user if not exist
+    user :
+      name : roboshop
+      state : present
+    

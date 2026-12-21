@@ -1,0 +1,16 @@
+- name : prompt level vars
+  hosts : localhost
+  connection : local
+  vars_prompt :
+  - name : username
+    prompt : please enter username
+    private : false
+
+  - name : password
+    prompt : please enter password
+    private : true
+
+  tasks :
+  - name : printing prompt vars
+    debug :
+      msg : "username = {{username}} , password = {{password}}"

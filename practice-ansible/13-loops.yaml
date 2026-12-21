@@ -1,0 +1,12 @@
+- name : practicing loops
+  hosts : local
+  connection : local
+
+  tasks :
+  - name : printing list values through loops
+    debug :
+      msg : "Hello {{item}}"
+    loop :
+      - mythri
+      - vinay
+      - sai

@@ -1,0 +1,9 @@
+- name : printing inventory vars
+  hosts : frontend # it refers to fronend vars in inventory.ini
+  connection : local
+
+  tasks :
+  - name : printing inventory.ini vars
+    debug :
+      msg : "my course is {{course}}"
+

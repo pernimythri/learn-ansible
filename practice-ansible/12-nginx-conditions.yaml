@@ -1,0 +1,18 @@
+- name : conditions
+  hosts : local
+  connection : local
+  become : yes
+
+  tasks :
+  - name : install nginx in Redhat
+    dnf :
+      name : nginx
+      state : present
+    when : ansible_facts.os_family=="RedHat"
+
+  - name : install nginx in Debian
+    apt :
+      name : nginx
+      state : present
+    when : ansible_facts.os_family=="Debian"
+    

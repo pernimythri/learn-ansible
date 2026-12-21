@@ -1,0 +1,25 @@
+- name : printing type of vars
+  hosts : localhost
+  connection : local
+  vars:
+    course : "devops"
+    duration : 120
+    topics :
+      - linux
+      - shell script
+      - ansible
+      - terraform
+      - docker
+
+    more_info : 
+      trainer : "siva"
+      months : 4
+
+  tasks :
+  - name : printing vars with data types
+    debug :
+      msg : 
+      - "course = {{course}}:{{course | type_debug}}"
+      - "duration = {{duration}}:{{duration | type_debug}}"
+      - "list of values = {{topics}}:{{topics | type_debug}}"
+      - "more info about course = {{more_info}}:{{more_info | type_debug}}"

@@ -1,0 +1,12 @@
+ - name : printing variables
+   hosts : localhost
+   connection : local
+
+   vars :
+     firstname : mythri
+     lastname : perni
+
+   tasks :
+   - name : printing name through variables
+     debug :
+       msg : "my name is {{firstname}} {{lastname}}"

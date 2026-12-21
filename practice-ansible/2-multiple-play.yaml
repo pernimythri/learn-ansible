@@ -1,0 +1,25 @@
+- name : play 1
+  hosts : localhost
+  connection : local
+
+  tasks :
+  - name : task 1
+    ansible.builtin.debug :
+      msg : hi i am task 1
+  - name : task 2
+    ansible.builtin.debug :
+      msg : i am task 2
+
+- name : play 2
+  hosts : localhost
+  connection : local
+
+  tasks :
+  - name : task 1
+    ansible.builtin.debug :
+      msg : i am task1 play 2
+  - name : task 2
+    ansible.builtin.debug :
+      msg : i am task 2 play 2
+      
+
