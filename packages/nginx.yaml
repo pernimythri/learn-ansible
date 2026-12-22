@@ -1,0 +1,10 @@
+- name : installing nginx
+  hosts : frontend 
+  connection : ssh
+
+  tasks : 
+    - name : install nginx
+      dnf : 
+        - name : nginx 
+          state : present
+          
