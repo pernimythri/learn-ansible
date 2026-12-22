@@ -1,0 +1,14 @@
+- name : install maven
+  hosts : backend
+
+  tasks :
+  - name : sntalling maven
+    dnf :
+      name : maven
+      state : present
+
+  - name : starting maven
+    service :
+      name : maven
+      state : started
+
