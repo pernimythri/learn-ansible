@@ -3,13 +3,15 @@
   become : yes
 
   tasks :
-  - name : sntalling maven
+  - name : intalling maven
     dnf :
       name : maven
       state : present
 
-  - name : starting maven
-    service :
-      name : maven
-      state : started
+  - name : checking maven version
+    command : mvn -version
+    register : maven_version
 
+  - name : displaying version
+    debug :
+      msg : "{{maven_version}}"
