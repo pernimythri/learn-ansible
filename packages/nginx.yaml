@@ -3,8 +3,9 @@
   connection : ssh
 
   tasks : 
-    - name : install nginx
-      dnf : 
-        - name : nginx 
-          state : present
-          
+  - name : install nginx
+    dnf : 
+      - name : nginx 
+        state : present
+
+      
