@@ -1,6 +1,6 @@
 - name : Installing package
   hosts : frontend
-  connection : local
+  connection : frontend
   become : yes
 
   tasks : 
