@@ -1,6 +1,7 @@
 - name : installing nginx
   hosts : frontend 
   connection : ssh
+  become : yes
 
   tasks : 
   - name : install nginx
