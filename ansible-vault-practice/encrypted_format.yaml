@@ -2,6 +2,7 @@
   hosts : frontend
   vars_files :
   - password.yaml
+  - vault.yaml
   tasks :
   - name : printing frontend user details
     debug :
