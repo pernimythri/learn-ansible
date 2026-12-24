@@ -3,7 +3,7 @@
   become : yes
   
   vars :
-    install_python : false
+    install_python : true
   tasks :    
   - name : install python3
     ansible.builtin.import_role :
