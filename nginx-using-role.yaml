@@ -1,5 +1,5 @@
 - name: Configure nginx using role
-  hosts: backend
+  hosts: _ansible_backend
   become: yes
 
   roles:
