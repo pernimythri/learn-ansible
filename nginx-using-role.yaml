@@ -1,0 +1,6 @@
+- name: Configure nginx using role
+  hosts: backend
+  become: yes
+
+  roles:
+    - nginx
