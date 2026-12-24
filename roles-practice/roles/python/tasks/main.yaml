@@ -1,0 +1,8 @@
+- name : printing message 
+  debug : 
+    msg : python installation
+    
+- name: Install Python3
+  ansible.builtin.dnf:
+    name: python3
+    state: present
