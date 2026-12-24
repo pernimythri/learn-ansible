@@ -8,5 +8,9 @@
     dnf : 
       name : nginx 
       state : present
+  - name : run the nginx
+    dnf :
+      name : nginx
+      state : started
 
       
