@@ -1,0 +1,12 @@
+- name : install python using import role
+  hosts : backend 
+  become : yes
+  
+  vars :
+    install_python : false
+  tasks :    
+  - name : install python3
+    ansible.builtin.include_role :
+      name : python
+    when : install_python
+
